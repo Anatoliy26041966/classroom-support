@@ -1,4 +1,4 @@
-const CACHE_NAME = 'classroom-cache-20261219-055432';
+const CACHE_NAME = 'classroom-cache-20261220-055304';
 const ASSETS = [
   './',
   './index.html',
